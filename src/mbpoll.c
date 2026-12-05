@@ -705,7 +705,7 @@ main (int argc, char **argv) {
                 }
                 vPrintReadValues (ctx.piStartRef[m], ctx.iCount, &ctx);
               }
-              // After printing all register values for this poll
+              // After printing all register values for this poll.
               fflush (stdout);
             }
             else {
@@ -717,6 +717,7 @@ main (int argc, char **argv) {
                 fprintf (stderr, "Read %s failed: %s\n",
                          sFunctionToStr (ctx.eFunction),
                          modbus_strerror (errno));
+                fflush (stderr);
               }
             }
             // Advance
